@@ -1,0 +1,16 @@
+Completed (60%):
+- Dataset downloaded (Kaggle)
+- Loaded Fake & True data
+- Assigned labels (0,1)
+- Combined dataset
+- Train-test split completed
+- TF-IDF vectorizer initialized
+- Frontend + backend folder structure created
+
+Pending (40%):
+- TF-IDF transform
+- Model training
+- Accuracy evaluation
+- Save model (joblib)
+- Flask API integration with model
+- Frontend-backend connection
